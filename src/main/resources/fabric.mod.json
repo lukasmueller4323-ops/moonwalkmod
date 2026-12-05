@@ -1,0 +1,20 @@
+{
+	"schemaVersion": 1,
+	"id": "moonwalk",
+	"version": "${version}",
+	"name": "Moonwalk",
+	"description": "Moonwalk-Animation mit weissem Hut, Billie Jean und Free-Look-Kamera.",
+	"authors": ["Moonwalk"],
+	"license": "All-Rights-Reserved",
+	"environment": "client",
+	"entrypoints": {
+		"client": ["de.moonwalk.MoonwalkClient"]
+	},
+	"mixins": ["moonwalk.mixins.json"],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.3",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}

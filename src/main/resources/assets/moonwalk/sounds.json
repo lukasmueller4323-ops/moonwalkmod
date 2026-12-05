@@ -1,0 +1,7 @@
+{
+	"billie_jean": {
+		"sounds": [
+			{ "name": "moonwalk:billie_jean", "stream": true }
+		]
+	}
+}

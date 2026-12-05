@@ -1,0 +1,52 @@
+{
+	"textures": {
+		"0": "moonwalk:item/fedora",
+		"particle": "moonwalk:item/fedora"
+	},
+	"elements": [
+		{
+			"name": "brim",
+			"from": [-0.5, 14.4, -0.5],
+			"to": [16.5, 15.2, 16.5],
+			"faces": {
+				"north": {"uv": [0, 0, 8, 1], "texture": "#0"},
+				"east":  {"uv": [0, 0, 8, 1], "texture": "#0"},
+				"south": {"uv": [0, 0, 8, 1], "texture": "#0"},
+				"west":  {"uv": [0, 0, 8, 1], "texture": "#0"},
+				"up":    {"uv": [0, 0, 8, 8], "texture": "#0"},
+				"down":  {"uv": [0, 0, 8, 8], "texture": "#0"}
+			}
+		},
+		{
+			"name": "crown",
+			"from": [1.0, 15.2, 1.0],
+			"to": [15.0, 20.8, 15.0],
+			"faces": {
+				"north": {"uv": [0, 0, 7, 3], "texture": "#0"},
+				"east":  {"uv": [0, 0, 7, 3], "texture": "#0"},
+				"south": {"uv": [0, 0, 7, 3], "texture": "#0"},
+				"west":  {"uv": [0, 0, 7, 3], "texture": "#0"},
+				"up":    {"uv": [0, 0, 7, 7], "texture": "#0"},
+				"down":  {"uv": [0, 0, 7, 7], "texture": "#0"}
+			}
+		},
+		{
+			"name": "band",
+			"from": [0.9, 15.2, 0.9],
+			"to": [15.1, 16.8, 15.1],
+			"faces": {
+				"north": {"uv": [9, 12, 15, 14], "texture": "#0"},
+				"east":  {"uv": [9, 12, 15, 14], "texture": "#0"},
+				"south": {"uv": [9, 12, 15, 14], "texture": "#0"},
+				"west":  {"uv": [9, 12, 15, 14], "texture": "#0"}
+			}
+		}
+	],
+	"display": {
+		"head": {
+			"rotation": [0, 0, 0],
+			"translation": [0, 0, 0.001],
+			"scale": [1, 1, 1]
+		}
+	}
+}
